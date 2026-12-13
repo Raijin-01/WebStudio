@@ -1,0 +1,127 @@
+.ws-container {
+  width: min(100% - 2rem, var(--ws-width, 68rem));
+  margin-inline: auto;
+}
+.ws-stack {
+  display: grid;
+  align-content: start;
+  gap: var(--ws-gap, 1rem);
+}
+.ws-grid {
+  display: grid;
+  gap: var(--ws-gap, 1rem);
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, var(--ws-column, 16rem)), 1fr)
+  );
+}
+.ws-title {
+  font-size: clamp(1.9rem, 4vw, 3.4rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.ws-prose {
+  max-inline-size: 65ch;
+  line-height: 1.65;
+}
+.ws-button,
+.ws-card,
+.ws-dialog {
+  font: inherit;
+  color: inherit;
+  border: 1px solid currentColor;
+  border-radius: var(--ws-radius, 0.4rem);
+  padding: 0.6em 1em;
+}
+.ws-button {
+  background: transparent;
+  cursor: pointer;
+  min-height: 2.75rem;
+}
+.ws-button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.ws-card {
+  display: block;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.ws-button:focus-visible,
+.ws-card:focus-visible,
+.ws-nav a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.ws-overlay {
+  position: fixed;
+  inset: 0;
+  background: #12141a80;
+  z-index: 10;
+}
+.ws-dialog {
+  position: fixed;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  background: Canvas;
+  color: CanvasText;
+  z-index: 11;
+  width: min(28rem, 85vw);
+  max-height: 80dvh;
+  overflow: auto;
+  box-sizing: border-box;
+}
+.ws-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+.ws-menu {
+  display: none;
+}
+@media (max-width: 40rem) {
+  .ws-menu {
+    display: inline-block;
+  }
+  .ws-nav ul {
+    display: grid;
+  }
+  .ws-nav ul[data-open="false"] {
+    display: none;
+  }
+}
+.ws-loading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.ws-loading > span {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ws-loading > span {
+    animation: ws-spin 1s linear infinite;
+  }
+}
+@keyframes ws-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ws-cursor {
+  position: fixed;
+  top: -0.45rem;
+  left: -0.45rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  z-index: 20;
+  pointer-events: none;
+}

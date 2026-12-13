@@ -1,0 +1,31 @@
+[mcp_servers.chrome-devtools]
+command = "npx"
+args = [
+  "--yes", "--ignore-scripts", "--package=chrome-devtools-mcp@1.15.0", "--",
+  "chrome-devtools-mcp", "--headless", "--isolated",
+  "--no-file-navigations", "--no-usage-statistics", "--no-performance-crux",
+]
+startup_timeout_sec = 60
+enabled_tools = [
+  "list_pages", "new_page", "navigate_page", "select_page", "close_page",
+  "list_console_messages", "get_console_message",
+  "list_network_requests", "get_network_request",
+  "performance_start_trace", "performance_stop_trace", "performance_analyze_insight",
+]
+
+[mcp_servers.shadcn]
+command = "node"
+args = ["node_modules/shadcn/dist/index.js", "mcp"]
+cwd = 'C:\Users\bibek\WebStudio'
+startup_timeout_sec = 30
+
+[mcp_servers.blender]
+command = 'C:\Users\bibek\WebStudio\.cache\blender-mcp\.venv\Scripts\python.exe'
+args = ["-m", "blmcp", "--transport", "stdio"]
+cwd = 'C:\Users\bibek\WebStudio\.cache\blender-mcp\server'
+startup_timeout_sec = 30
+enabled_tools = ["get_objects_summary", "get_object_detail_summary", "execute_blender_code"]
+
+[mcp_servers.blender.env]
+BLENDER_MCP_HOST = "127.0.0.1"
+BLENDER_MCP_PORT = "9876"

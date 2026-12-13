@@ -1,0 +1,15 @@
+{
+  "name": "@webstudio/shaders",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "pixi.js": "8.23.0"
+  },
+  "peerDependencies": {
+    "three": "^0.187.0"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

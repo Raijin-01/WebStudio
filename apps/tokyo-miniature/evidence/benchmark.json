@@ -1,0 +1,40 @@
+{
+  "browser": "158.0.8127.89",
+  "viewport": "1440 × 900",
+  "graphics": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1019,
+    "height": 757,
+    "devicePixelRatio": 1,
+    "drawCalls": 36,
+    "triangles": 119502,
+    "firstFrameAfterReadyMs": 883
+  },
+  "frameTimes": {
+    "frames": 500,
+    "elapsedMs": 5000,
+    "medianMs": 10,
+    "p95Ms": 10.1,
+    "maxMs": 10.2,
+    "meanFps": 100
+  },
+  "checks": [
+    "Introductory camera move",
+    "Foliage moves with a stationary camera",
+    "Pointer building selection",
+    "All six field notes and keyboard dismissal",
+    "Street shot and return to overview",
+    "Time of day and lit night model",
+    "Fullscreen round trip",
+    "Low power and high detail",
+    "Reduced motion, orbit, pan, wheel, zoom and camera reset",
+    "Responsive layout and guide",
+    "Touch orbit, two-finger pan and pinch",
+    "No-WebGL field guide"
+  ],
+  "errors": [],
+  "badResponses": [],
+  "warnings": [
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ]
+}

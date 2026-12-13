@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+  color: #202629;
+  background: #fafbf9;
+}
+main {
+  padding-block: clamp(1rem, 5vw, 4rem);
+}
+h1,
+h2,
+p {
+  margin-block: 0.25em;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+input,
+select {
+  max-width: 100%;
+}
+a {
+  color: inherit;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+label {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+:focus-visible {
+  outline: 3px solid #24648d;
+  outline-offset: 3px;
+}
+.editorial {
+  --ws-width: 48rem;
+}
+.editorial h1,
+.editorial article {
+  font-family: Georgia, serif;
+}
+.editorial article {
+  padding-block: 2rem;
+  border-block: 1px solid;
+}

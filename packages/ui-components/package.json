@@ -1,0 +1,26 @@
+{
+  "name": "@webstudio/ui-components",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@xyflow/react": "13.0.3",
+    "d3": "7.9.2",
+    "lucide-react": "1.86.0",
+    "radix-ui": "1.8.1",
+    "react-is": "19.3.1",
+    "recharts": "3.11.3"
+  },
+  "devDependencies": {
+    "@types/d3": "7.4.3"
+  },
+  "peerDependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "exports": {
+    ".": "./src/index.tsx",
+    "./styles.css": "./src/styles.css",
+    "./preferences": "./src/preferences.ts"
+  }
+}

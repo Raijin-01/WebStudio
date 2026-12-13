@@ -1,0 +1,76 @@
+{
+  "browser": "158.0.8127.89",
+  "method": "Headless Chrome on Windows. Browser rAF intervals and renderer frame counters sampled over 3 seconds per preset at 1440 x 900, DPR 1. Local production preview.",
+  "checks": [
+    "Keyboard skip link receives first focus",
+    "Manual pause and resume stop and restart the renderer",
+    "Keyboard orbit changes reactor pose",
+    "Pointer orbit responds with damped motion",
+    "Button disintegration, click reassembly, and interrupted reversal",
+    "Energy pulse updates output and returns to idle",
+    "Lower quality reduces framebuffer dimensions and persists on reload",
+    "Navigation, scroll-driven separation, keyboard range, and scroll restore",
+    "Offscreen hero renderer rests during network inspection",
+    "All five network relay controls and direct map selection",
+    "All six terminal commands, quick commands, unknown input and history",
+    "desktop viewport fits, reduced-motion scene rests, all four sections captured",
+    "tablet viewport fits, reduced-motion scene rests, all four sections captured",
+    "Touch navigation, Escape focus return, tap disassembly and reassembly",
+    "Emulated touch drag orbits without triggering disassembly",
+    "mobile viewport fits, reduced-motion scene rests, all four sections captured",
+    "320 px reflow without horizontal overflow",
+    "WebGL unavailable: local fallback images and state controls",
+    "No runtime errors or HTTP errors in tested flows"
+  ],
+  "measurements": {
+    "high": {
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frameCount": 301,
+      "elapsedMs": 3004.2,
+      "renderedFrames": 301,
+      "medianFrameMs": 10,
+      "p95FrameMs": 10.1,
+      "drawCalls": 28,
+      "triangles": 47268,
+      "buffer": [
+        759,
+        551
+      ]
+    },
+    "low": {
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frameCount": 301,
+      "elapsedMs": 3007.7,
+      "renderedFrames": 301,
+      "medianFrameMs": 10,
+      "p95FrameMs": 10.1,
+      "drawCalls": 28,
+      "triangles": 30120,
+      "buffer": [
+        622,
+        452
+      ]
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "httpFailures": [],
+  "screenshots": [
+    "desktop-dispersed.png",
+    "desktop-pulse.png",
+    "desktop-interface.png",
+    "desktop-systems.png",
+    "desktop-network.png",
+    "desktop-access.png",
+    "tablet-interface.png",
+    "tablet-systems.png",
+    "tablet-network.png",
+    "tablet-access.png",
+    "mobile-interface.png",
+    "mobile-systems.png",
+    "mobile-network.png",
+    "mobile-access.png"
+  ]
+}

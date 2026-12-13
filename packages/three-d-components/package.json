@@ -1,0 +1,22 @@
+{
+  "name": "@webstudio/three-d-components",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/postprocessing": "3.2.2",
+    "postprocessing": "6.39.6",
+    "@webstudio/ui-components": "0.0.0",
+    "@webstudio/shaders": "0.0.0"
+  },
+  "peerDependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "exports": {
+    ".": "./src/index.tsx"
+  }
+}
